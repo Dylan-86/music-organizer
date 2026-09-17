@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+*.egg
+*.egg-info
+dist/
+build/
+wheels/
+pip-log.txt
+pip-delete-this.txt
+*.pex
+*.spec
+*.whl
+*.lib
+
+# PyInstaller
+**/__pycache__
+**/.DS_Store
+**/*_MEI*
+/dist
+/build
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Cartella di test con file audio reali (mai da pubblicare)
+Music/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Translations
+*.mo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors configuration files
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
